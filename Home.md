@@ -94,6 +94,12 @@ none
 * Initial publication
 * Collects X extensions
 
+## Version 2.1.1 Release Notes
+* Collects X + 1 extensions
+
+## Version 2.1.2 Release Notes
+* Fixed issue with Server Manager , see https://jira.castsoftware.com/browse/SCRAIP-34924
+
 
 
 
