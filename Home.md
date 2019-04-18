@@ -100,6 +100,8 @@ none
 ## Version 2.1.2 Release Notes
 * Fixed issue with Server Manager , see https://jira.castsoftware.com/browse/SCRAIP-34924
 
+## Version 2.1.3 Release Notes
+* Adding new extension in the collection : com.castsoftware.uc.http.response.splitting.blackboxes
 
 
 
