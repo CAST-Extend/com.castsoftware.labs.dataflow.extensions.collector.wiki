@@ -103,6 +103,12 @@ none
 ## Version 2.1.3 Release Notes
 * Adding new extension in the collection : com.castsoftware.uc.http.response.splitting.blackboxes
 
+## Version 2.1.4 Release Notes
+* Removed Dataflow SME kit extension from the dependencies, since it prevent to select the collector in Manage Extensions dialog, due to the nature of Dataflow SME kit (not installable by ServMan).    
+
+## Version 2.2.0 Release Notes
+* Adding new extension in the collection : com.castsoftware.labs.dataflow.for.sql.sanitization
+
 
 
 
