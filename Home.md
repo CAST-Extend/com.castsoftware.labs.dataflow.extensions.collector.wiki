@@ -114,3 +114,5 @@ none
 ## Version 2.2.1 Release Notes
 * New fixed iconURL, to allow display in Extension Downloader
 
+## Version 2.3.0 Release Notes
+* Adding new extension in the collection : com.castsoftware.uc.msmq.blackboxes
