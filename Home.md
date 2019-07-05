@@ -116,3 +116,6 @@ none
 
 ## Version 2.3.0 Release Notes
 * Adding new extension in the collection : com.castsoftware.uc.msmq.blackboxes
+
+## Version 2.4.0 Release Notes
+* Adding new extension in the collection : com.castsoftware.uc.ibm.mq.blackboxes
